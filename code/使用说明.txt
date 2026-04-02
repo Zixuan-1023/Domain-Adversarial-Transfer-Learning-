@@ -1,0 +1,5 @@
+1、按照requirements.txt中按照好依赖文件
+2、在Resnet.py中设置好模型路径
+3、在DAN.py中设置好数据路径
+4、直接运行DAN.py
+5、在app.log中统计结果
